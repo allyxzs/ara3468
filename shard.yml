@@ -1,0 +1,10 @@
+name: ara3468
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Compost & Soil Soil Mixer — mixes soil for compost bins by volume: compost, drainage material, base soil and cost (ARA 3468, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3468:
+    main: src/main.cr
